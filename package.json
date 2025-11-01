@@ -1,0 +1,16 @@
+{
+  "name": "autopost-ai",
+  "version": "1.0.0",
+  "description": "AutoPostAI Telegram bot",
+  "main": "bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.15.3",
+    "dotenv": "^16.4.5",
+    "openai": "^4.59.1",
+    "rss-parser": "^3.13.0"
+  }
+}
